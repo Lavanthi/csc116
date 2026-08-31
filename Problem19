@@ -1,0 +1,19 @@
+//importing scanner to get user input
+import java.util.Scanner;
+
+//our class is called Problem19
+public class Problem19{
+    //this is the main method where the code runs
+    public static void main(String[] args){
+        //creating scanner obj to get input from user
+        Scanner input = new Scanner(System.in);
+
+        //getting first and last name from use and storing them into variables
+        String firstName = input.next();
+        String lastName = input.next();
+        //getting the first character of each name and combining them into initials
+        String initials = " " + firstName.chatAt(0) = lastName.charAt(0);
+        //changign letters to uppercase and printing them out
+        System.out.println(initials.toUpperCase());
+    }
+}
