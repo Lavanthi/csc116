@@ -1,0 +1,12 @@
+//making the class and calling it Problem17
+public class Problem17{
+    //the main method where the code runs
+    public static void main(String[] args){
+
+        //creating a string variable sayong the word "programming"
+        String word = "programming";
+
+        //printing the first 3 letters,last three words and total number of letters using length
+        System.out.println("First three letters are " + word.substring(0,3) + ", the last three letters are " + word.substring(word.length()-3) + ", and the total number of letters is " + word.length() + ".");
+    }
+}
