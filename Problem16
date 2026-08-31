@@ -1,0 +1,15 @@
+//importing scanner class to get input from user
+import java.util.Scanner;
+
+public class Problem16{
+    public static void main(String[] args){
+        //creating a scanner obj to get and read input from user
+        Scanner input = new Scanner(System.in);
+
+        //getting first and last name from user and storing them into variables
+        String firstName = input.nextLine();
+        String lastName = input.nextLine();
+        //printing out the full name
+        System.out.println(lastName + ", " + firstName);
+    }
+}
